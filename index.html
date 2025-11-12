@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Confirmation Status</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 80px;
+        }
+        h1 {
+            color: #2c8e2c;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        p {
+            font-size: 18px;
+            margin-top: 20px;
+        }
+        .header {
+            color: green;
+            font-size: 24px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="header"></div>
+    <h1>User Confirmation Status</h1>
+    
+    <button onclick="startConfirmation()">Click to Start Confirmation</button>
+    
+    <p id="status">User confirmation status: </p>
+
+    <script>
+        function startConfirmation() {
+            let confirmation = confirm("Are you ready?");
+            document.getElementById("status").textContent = 
+                "User confirmation status: " + confirmation;
+        }
+    </script>
+
+    
+</body>
+</html>
